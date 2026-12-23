@@ -1,0 +1,14 @@
+bin/
+obj/
+out/
+TestResults/
+__pycache__/
+*.pyc
+.vs/
+.idea/
+.vscode/
+*.user
+*.log
+.env
+.local/
+*.local.json

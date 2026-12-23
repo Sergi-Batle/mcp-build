@@ -1,0 +1,11 @@
+{
+  "projects": [
+    { "id": "cart", "path": "Cart/Cart.csproj" },
+    {
+      "id": "cart-tests",
+      "path": "Cart.Tests/Cart.Tests.csproj",
+      "dependsOn": ["cart"],
+      "targets": ["build", "test"]
+    }
+  ]
+}
